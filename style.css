@@ -1,0 +1,8 @@
+body{
+    margin: 0;
+    overflow: hidden;
+}
+
+canvas{
+    background-color: rgb(25, 144, 174);
+}
